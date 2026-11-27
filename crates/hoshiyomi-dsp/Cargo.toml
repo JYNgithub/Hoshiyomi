@@ -1,0 +1,9 @@
+[package]
+name = "hoshiyomi-dsp"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+description = "Device- and plugin-independent Hoshiyomi synthesizer DSP"
+
+[lints]
+workspace = true
